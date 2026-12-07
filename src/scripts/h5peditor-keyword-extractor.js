@@ -81,7 +81,8 @@ export default class KeywordExtractor {
     // Re-create previously stored keywords
     if (this.params.keywords) {
       this.buildKeywords(
-        this.params.keywords, KeywordExtractor.COMMAND_PARSE_KEYWORDS
+        this.params.keywords,
+        KeywordExtractor.COMMAND_PARSE_KEYWORDS
       );
     }
 
@@ -154,7 +155,8 @@ export default class KeywordExtractor {
         {
           onClicked: () => {
             this.buildKeywords(
-              childInstance.$input.get(0).value.trim(), command
+              childInstance.$input.get(0).value.trim(),
+              command
             );
           }
         }

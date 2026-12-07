@@ -53,7 +53,7 @@ export default class DOMUtil {
           return siblings;
         }
 
-        if (focussableElement === element ) {
+        if (focussableElement === element) {
           done = true;
           return siblings;
         }
